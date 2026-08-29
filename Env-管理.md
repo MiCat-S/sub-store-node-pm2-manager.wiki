@@ -38,7 +38,7 @@ sudo substore env
 | `SUB_STORE_BACKEND_SYNC_CRON` | 定时同步 |
 | `SUB_STORE_MMDB_*` | MMDB 文件与更新设置 |
 
-完整示例：[`.env.example`](https://github.com/Autlin/sub-store-node-pm2-manager/blob/main/.env.example)
+完整示例：[`.env.example`](https://github.com/MiCat-S/sub-store-node-pm2-manager/blob/main/.env.example)
 
 ## 修改前端目录
 

@@ -7,7 +7,7 @@
 ## ⚡ 快速开始
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Autlin/sub-store-node-pm2-manager/main/substore.sh -o /tmp/substore.sh && chmod +x /tmp/substore.sh && sudo /tmp/substore.sh
+curl -fsSL https://raw.githubusercontent.com/MiCat-S/sub-store-node-pm2-manager/main/substore.sh -o /tmp/substore.sh && chmod +x /tmp/substore.sh && sudo /tmp/substore.sh
 ```
 
 进入菜单后选择：
@@ -48,4 +48,4 @@ sudo substore
 - 多实例隔离管理
 - 更新失败自动回滚
 
-项目主页：[Autlin/sub-store-node-pm2-manager](https://github.com/Autlin/sub-store-node-pm2-manager)
+项目主页：[MiCat-S/sub-store-node-pm2-manager](https://github.com/MiCat-S/sub-store-node-pm2-manager)
